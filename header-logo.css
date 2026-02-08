@@ -8,4 +8,8 @@
     width: 12.5rem;
     height: auto;
   }
+
+  .container {
+    max-width: 1440px;
+  }
 }

@@ -283,4 +283,7 @@
   .techbook__header-title {
     font-size: 4.4rem;
   }
+  .container {
+    max-width: 1440px;
+  }
 }

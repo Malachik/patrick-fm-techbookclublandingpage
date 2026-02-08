@@ -299,4 +299,7 @@
     max-width: 15ch;
     font-family: var(--font-martian);
   }
+  .container {
+    max-width: 1440px;
+  }
 }

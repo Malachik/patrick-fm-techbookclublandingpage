@@ -311,4 +311,8 @@
   .cta__btn {
     width: 27%;
   }
+
+  .container {
+    max-width: 1440px;
+  }
 }
