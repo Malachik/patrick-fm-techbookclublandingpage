@@ -1,0 +1,314 @@
+:root {
+  /* =====================
+     Layout
+  ====================== */
+  --layout-mobile: 375px;
+  --layout-desktop: 1440px;
+
+  /* =====================
+     Colors — Primary
+  ====================== */
+  --purple-50: hsl(260, 100%, 95%);
+  --purple-300: hsl(264, 82%, 80%);
+  --purple-500: hsl(263, 55%, 52%);
+
+  /* =====================
+     Colors — Neutral
+  ====================== */
+  --white: hsl(0, 0%, 100%);
+  --grey-100: hsl(214, 17%, 92%);
+  --grey-200: hsl(0, 0%, 81%);
+  --grey-400: hsl(224, 10%, 45%);
+  --grey-500: hsl(217, 19%, 35%);
+  --dark-blue: hsl(219, 29%, 14%);
+  --black: hsl(0, 0%, 7%);
+
+  /* =====================
+     Typography
+  ====================== */
+  --font-family-base: "Barlow Semi Condensed", sans-serif;
+
+  /* Body copy */
+  --font-size-body: 0.8125rem; /* 13px */
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+
+  /* Line heights */
+  --line-height-body: 1.4;
+  /* =====================
+     Neutral Colors
+  ====================== */
+  --neutral-900: hsl(194, 78%, 11%); /* #062630 */
+  --neutral-700: hsl(195, 23%, 28%); /* #385159 */
+  --neutral-200: hsl(17, 12%, 89%); /* #E6E1DF */
+  --neutral-100: hsl(17, 41%, 97%); /* #FAF5F3 */
+  --neutral-0: hsl(0, 0%, 100%); /* #FFFFFF */
+
+  /* =====================
+     Accent — Light Salmon
+  ====================== */
+  --salmon-500: hsl(22, 99%, 72%); /* #FEA36F */
+  --salmon-100: hsl(22, 100%, 91%); /* #FFE2D1 */
+  --salmon-50: hsl(23, 100%, 97%); /* #FFF5EF */
+
+  /* =====================
+     Gradients
+  ====================== */
+  --gradient-text: linear-gradient(107deg, #ff9a60 -11.37%, #062630 61.84%);
+
+  --gradient-surface: linear-gradient(90deg, #ffe2d1 0%, #fff5ef 100%);
+
+  /* =====================
+     Spacing Scale
+  ====================== */
+
+  --spacing-0: 0;
+  --spacing-2px: 2px;
+  --spacing-4px: 4px;
+  --spacing-6px: 6px;
+  --spacing-8px: 8px;
+  --spacing-12px: 12px;
+  --spacing-16px: 16px;
+  --spacing-20px: 20px;
+  --spacing-24px: 24px;
+  --spacing-32px: 32px;
+  --spacing-40px: 40px;
+  --spacing-48px: 48px;
+  --spacing-64px: 64px;
+  --spacing-80px: 80px;
+
+  /* =====================
+     Font Families
+  ====================== */
+  --font-martian: "Martian Mono", monospace;
+  --font-inter: "Inter", sans-serif;
+
+  /* =====================
+     Font Weights
+  ====================== */
+  --weight-regular: 400;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+
+  /* =====================
+     Text Preset 1
+     Martian Mono Bold
+  ====================== */
+  --text-preset-1-font: var(--font-martian);
+  --text-preset-1-weight: var(--weight-bold);
+  --text-preset-1-size: 3.875rem; /* 62px */
+  --text-preset-1-line-height: 1.2;
+  --text-preset-1-letter-spacing: -2px;
+
+  /* Mobile */
+  --text-preset-1-size-mobile: 2.375rem; /* 38px */
+
+  /* =====================
+     Text Preset 2
+     Martian Mono SemiBold
+  ====================== */
+  --text-preset-2-font: var(--font-martian);
+  --text-preset-2-weight: var(--weight-semibold);
+  --text-preset-2-size: 3.125rem; /* 50px */
+  --text-preset-2-line-height: 1.3;
+  --text-preset-2-letter-spacing: -2px;
+
+  /* Mobile */
+  --text-preset-2-size-mobile: 2.125rem; /* 34px */
+
+  /* =====================
+     Text Preset 3
+     Martian Mono SemiBold
+  ====================== */
+  --text-preset-3-font: var(--font-martian);
+  --text-preset-3-weight: var(--weight-semibold);
+  --text-preset-3-size: 2.125rem; /* 34px */
+  --text-preset-3-line-height: 1.3;
+  --text-preset-3-letter-spacing: -1px;
+
+  /* Mobile */
+  --text-preset-3-size-mobile: 1.5rem; /* 24px */
+  --text-preset-3-line-height-mobile: 1.1;
+
+  /* =====================
+     Text Preset 4
+     Martian Mono SemiBold / Regular
+  ====================== */
+  --text-preset-4-font: var(--font-martian);
+  --text-preset-4-weight-semibold: var(--weight-semibold);
+  --text-preset-4-weight-regular: var(--weight-regular);
+  --text-preset-4-size: 1.5rem; /* 24px */
+  --text-preset-4-line-height: 1.1;
+  --text-preset-4-letter-spacing: -1px;
+
+  /* =====================
+     Text Preset 5
+     Inter Regular / SemiBold
+  ====================== */
+  --text-preset-5-font: var(--font-inter);
+  --text-preset-5-weight-regular: var(--weight-regular);
+  --text-preset-5-weight-semibold: var(--weight-semibold);
+  --text-preset-5-size: 1.25rem; /* 20px */
+  --text-preset-5-line-height: 1.4;
+  --text-preset-5-letter-spacing: -0.5px;
+
+  /* =====================
+     Text Preset 6
+     Martian Mono SemiBold
+  ====================== */
+  --text-preset-6-font: var(--font-martian);
+  --text-preset-6-weight: var(--weight-semibold);
+  --text-preset-6-size: 1.125rem; /* 18px */
+  --text-preset-6-line-height: 1.3;
+  --text-preset-6-letter-spacing: -1px;
+
+  /* Mobile */
+  --text-preset-6-size-mobile: 1rem; /* 16px */
+
+  /* =====================
+     Text Preset 7
+     Martian Mono Regular
+  ====================== */
+  --text-preset-7-font: var(--font-martian);
+  --text-preset-7-weight: var(--weight-regular);
+  --text-preset-7-size: 0.875rem; /* 14px */
+  --text-preset-7-line-height: 1.2;
+  --text-preset-7-letter-spacing: -1px;
+}
+
+.cta__title {
+  line-height: var(--text-preset-2-line-height);
+  font-family: var(--font-martian);
+  font-weight: var(--text-preset-2-weight);
+  margin-block-end: var(--spacing-40px);
+  color: var(--neutral-0);
+  text-align: center;
+  font-size: 2rem;
+  line-height: 1.2;
+  max-width: 15ch;
+  padding: 0;
+  margin-inline: auto;
+}
+
+.cta__wrapper {
+  background-image: url(./images/pattern-dark-bg.svg);
+  background-repeat: no-repeat;
+  overflow: clip;
+  background-color: var(--neutral-900);
+  color: var(--neutral-0);
+  border-top-left-radius: var(--spacing-16px);
+  border-top-right-radius: var(--spacing-16px);
+  backdrop-filter: blur(10px);
+}
+
+.cta__universal-btn {
+  background-color: var(--salmon-50);
+  font-size: var(--text-preset-6-size-mobile);
+  font-family: var(--font-martian);
+  width: 100%;
+  border: 3px solid var(--neutral-0);
+  color: var(--neutral-0);
+  font-weight: var(--font-weight-semibold);
+  padding: 1.2rem 1.1rem;
+  border-radius: 4px;
+  text-transform: uppercase;
+  letter-spacing: var(--text-preset-6-letter-spacing);
+  margin-block-start: var(--spacing-32px);
+  cursor: pointer;
+  text-decoration: none;
+  background-color: inherit;
+}
+
+.cta__up-arrow {
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.cta__wrapper {
+  padding-block: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  max-width: 100%;
+}
+
+.footer__separator {
+  border: 1px solid rgba(245, 245, 245, 0.322);
+  padding-left: 100%;
+  margin-bottom: 1rem;
+}
+
+.cta__btn {
+  display: inline-block;
+  width: 100%;
+  padding: 1rem 0.5rem;
+
+  font-family: var(--font-martian);
+  font-size: var(--text-preset-6-size-mobile);
+  letter-spacing: var(--text-preset-6-letter-spacing);
+  text-align: center;
+  text-decoration: none;
+  color: whitesmoke;
+  /* background-color: var(--salmon-50); */
+  border: 3px solid whitesmoke;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  margin-block-end: var(--spacing-20px);
+}
+
+.cta__btn:hover {
+  background: var(--gradient-text);
+  transform: translateY(-6px);
+}
+
+.btn__down-up-arrow {
+  display: inline-block;
+  margin-left: 0.5rem;
+  vertical-align: middle;
+}
+
+/* xs */
+@media (min-width: 475px) {
+  .cta__title {
+    font-size: 2.5rem;
+    max-width: 15ch;
+  }
+}
+
+/* sm */
+@media (min-width: 640px) {
+  .cta__title {
+    font-size: 2.5rem;
+    max-width: 15ch;
+  }
+  .cta__btn {
+    width: 50%;
+  }
+}
+
+/* md */
+@media (min-width: 768px) {
+  .cta__title {
+    font-size: 2.5rem;
+    max-width: 25ch;
+  }
+  .cta__btn {
+    width: 50%;
+  }
+  .fivestar__img-container {
+    margin-top: 2rem;
+    display: block;
+  }
+}
+
+@media (min-width: 1440px) {
+  .cta__title {
+    font-size: 2.5rem;
+    max-width: 25ch;
+  }
+  .cta__btn {
+    width: 27%;
+  }
+}

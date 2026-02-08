@@ -1,0 +1,286 @@
+:root {
+  /* =====================
+     Layout
+  ====================== */
+  --layout-mobile: 375px;
+  --layout-desktop: 1440px;
+
+  /* =====================
+     Colors — Neutral
+  ====================== */
+  --neutral-900: hsl(194, 78%, 11%);
+  --neutral-700: hsl(195, 23%, 28%);
+  --neutral-200: hsl(17, 12%, 89%);
+  --neutral-100: hsl(17, 41%, 97%);
+  --neutral-0: hsl(0, 0%, 100%);
+
+  /* =====================
+     Accent — Salmon
+  ====================== */
+  --salmon-500: hsl(22, 99%, 72%);
+  --salmon-100: hsl(22, 100%, 91%);
+  --salmon-50: hsl(23, 100%, 97%);
+
+  /* =====================
+     Gradients
+  ====================== */
+  --gradient-text: linear-gradient(107deg, #ff9a60 -11.37%, #062630 61.84%);
+  --gradient-surface: linear-gradient(90deg, #ffe2d1 0%, #fff5ef 100%);
+
+  /* =====================
+     Spacing Scale
+  ====================== */
+  --spacing-0: 0;
+  --spacing-4px: 4px;
+  --spacing-8px: 8px;
+  --spacing-12px: 12px;
+  --spacing-16px: 16px;
+  --spacing-20px: 20px;
+  --spacing-24px: 24px;
+  --spacing-32px: 32px;
+  --spacing-48px: 48px;
+  --spacing-64px: 64px;
+  --spacing-80px: 80px;
+
+  /* =====================
+     Fonts
+  ====================== */
+  --font-martian: "Martian Mono", monospace;
+  --font-inter: "Inter", sans-serif;
+
+  /* =====================
+     Font Weights
+  ====================== */
+  --weight-regular: 400;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+
+  /* =====================
+     Text Presets (used)
+  ====================== */
+  --text-preset-1-size-mobile: 2.375rem;
+  --text-preset-1-line-height: 1.2;
+  --text-preset-1-letter-spacing: -2px;
+
+  --text-preset-5-line-height: 1.4;
+  --text-preset-5-letter-spacing: -0.5px;
+
+  --text-preset-6-size-mobile: 1rem;
+  --text-preset-6-letter-spacing: -1px;
+
+  --text-preset-7-size: 0.875rem;
+  --text-preset-7-line-height: 1.2;
+  --text-preset-7-letter-spacing: -1px;
+}
+
+/* =====================
+   Layout Containers
+====================== */
+.main__project-content,
+.techbook__header-logo-container,
+.techbook__content-header-content-container {
+  width: 100%;
+  margin-inline: auto;
+}
+
+.techbook__content-header-content-container {
+  display: grid;
+  place-items: center;
+}
+
+/* =====================
+   Header
+====================== */
+.techbook__header-container {
+  background-image: url("./images/pattern-light-bg.svg"),
+    url("./images/pattern-glow.svg");
+  background-repeat: repeat, no-repeat;
+  background-position: top, right calc(5vw - 30.1875rem) bottom -40.125rem;
+  backdrop-filter: blur(10px);
+  border: 2px solid hsla(196, 46%, 73%, 0.164);
+  padding-block-end: 5rem;
+}
+
+.techbook__header-logo-container {
+  margin-block: var(--spacing-24px) var(--spacing-48px);
+}
+
+.techbook__header-title {
+  max-width: 15ch;
+  margin-block-end: var(--spacing-24px);
+
+  font-family: var(--font-martian);
+  font-weight: var(--weight-bold);
+  font-size: var(--text-preset-1-size-mobile);
+  line-height: var(--text-preset-1-line-height);
+  letter-spacing: var(--text-preset-1-letter-spacing);
+
+  background: var(--gradient-text);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.techbook__header-description {
+  margin-block: var(--spacing-24px) var(--spacing-32px);
+
+  font-family: var(--font-inter);
+  font-size: 1.299rem;
+  font-weight: 300;
+  line-height: var(--text-preset-5-line-height);
+  letter-spacing: var(--text-preset-5-letter-spacing);
+  color: var(--neutral-700);
+}
+
+.techbook__header-big-img-container {
+  border-radius: 5px;
+  overflow: clip;
+}
+
+/* =====================
+   Button
+====================== */
+.techbook__btn {
+  display: inline-block;
+  width: 100%;
+  padding: 1rem 0.5rem;
+
+  font-family: var(--font-martian);
+  font-size: var(--text-preset-6-size-mobile);
+  letter-spacing: var(--text-preset-6-letter-spacing);
+  text-align: center;
+  text-decoration: none;
+
+  color: var(--neutral-900);
+  background-color: var(--salmon-50);
+  border: 3px solid var(--neutral-700);
+  border-radius: 12px;
+
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  margin-block-end: var(--spacing-20px);
+}
+
+.techbook__btn:hover {
+  background-color: var(--gradient-surface);
+  transform: translateY(-6px);
+}
+
+.btn__down-arrow {
+  display: inline-block;
+  margin-left: 0.5rem;
+  vertical-align: middle;
+}
+
+/* =====================
+   Ratings Section
+====================== */
+.techbook__header-3-head-img-container {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-block-end: var(--spacing-48px);
+}
+
+.techbook__header-3faces-img {
+  width: 8rem;
+  height: auto;
+}
+
+.stars__container {
+  display: flex;
+}
+
+.fivestar__img-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.techbook__header-stats {
+  display: inline;
+  font-family: var(--font-martian);
+  font-size: var(--text-preset-7-size);
+  line-height: var(--text-preset-7-line-height);
+  letter-spacing: var(--text-preset-7-letter-spacing);
+  color: var(--neutral-700);
+}
+
+/* =====================
+   Media Queries
+====================== */
+
+/* xs */
+@media (min-width: 29.6875rem) {
+  .btn {
+    display: inline-flex;
+    width: max-content;
+    max-width: 90%;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem 1.5rem;
+  }
+}
+
+/* sm */
+@media (min-width: 640px) {
+  .techbook__header-title {
+    font-size: 2.8rem;
+  }
+
+  .techbook__header-description {
+    font-size: 1.5rem;
+  }
+}
+
+/* md */
+@media (min-width: 768px) {
+  .techbook__header-description {
+    max-width: 53ch;
+    font-size: 1.3rem;
+  }
+  .techbook__header-title {
+    font-size: 3rem;
+    margin-left: 0;
+  }
+}
+
+/* lg */
+@media (min-width: 1024px) {
+  .techbook__header-title {
+    font-size: 4rem;
+    margin-block: 2rem 3rem;
+  }
+
+  .techbook__btn {
+    font-size: 1.5rem;
+  }
+  .techbook__header-description {
+    max-width: 52ch;
+    font-size: 1.9rem;
+  }
+}
+
+/* xl */
+@media (min-width: 1440px) {
+  .techbook__content-header-content-container {
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 3.5rem;
+    margin-block-start: 3rem;
+  }
+
+  .techbook__header-content-wrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .techbook__header-description {
+    max-width: 40ch;
+    font-size: 1.5rem;
+    font-weight: 400;
+  }
+
+  .techbook__header-title {
+    font-size: 4.4rem;
+  }
+}

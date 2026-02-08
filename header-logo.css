@@ -1,0 +1,11 @@
+.header__logo-wrapper {
+  margin-block-start: 24px;
+}
+
+/* xs */
+@media (min-width: 1440px) {
+  .techbook__headerlogo-img {
+    width: 12.5rem;
+    height: auto;
+  }
+}
